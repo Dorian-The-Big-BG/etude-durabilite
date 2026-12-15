@@ -592,5 +592,14 @@ h2,h3,.hy b{font-family:"Squada One","Arial Narrow",sans-serif;text-transform:up
 @keyframes drift2{0%{transform:translate3d(5%,4%,0) scale(1.05)}50%{transform:translate3d(-5%,-3%,0) scale(1)}100%{transform:translate3d(3%,-6%,0) scale(1.08)}}
 @media (prefers-reduced-motion:reduce){.band::before,.band::after{animation:none}}
 </style>
+<style>
+/* hauts et bas de section moins vides */
+.band:not(.hero){padding-block:clamp(60px,6.5vw,100px)}
+.band:not(.hero) .wrap>p:last-child,.band:not(.hero) .wrap>ul:last-child,.band:not(.hero) .wrap>div:last-child>p:last-child{margin-bottom:0}
+@media(max-width:600px){
+ .band:not(.hero){padding-block:50px}
+ #durab{padding-block:44px!important}
+}
+</style>
 </body>
 </html>
