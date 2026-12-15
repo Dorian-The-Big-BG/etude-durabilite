@@ -2,7 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07090a">
 <title>Étude durabilité cyclisme</title>
 <meta name="claude:search" content="Page de pré-inscription à un test de durabilité en cyclisme pour une étude de mémoire de Master. Elle explique la durabilité, montre une séance test sous forme de tracé de puissance, le déroulé en quatre étapes, trois dates de départ, une liste pour savoir si l'étude est faite pour soi et les infos pratiques. Tons gris, vert et orange, cartes blanches sur fond gris clair.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,6 +50,7 @@ a:focus-visible{outline:3px solid var(--g2);outline-offset:3px}
 <header class="band grey hero" id="etude">
   <div class="wrap">
     <h1><span class="l">Test de <span class="hl">durabilité</span> -</span> <span class="l">Étude Master EOPS</span></h1>
+    <p class="byline">Par Dorian Grandfils, Master 2 EOPS, Université de Lille</p>
     <div class="txt">
       <p>Dans le cadre d’un mémoire de recherche en sciences du sport, je recherche des cyclistes amateurs/compétiteurs.</p>
       <ul class="ticks hm">
@@ -134,15 +136,15 @@ a:focus-visible{outline:3px solid var(--g2);outline-offset:3px}
     <p class="intro">Quatre étapes, du test de départ au bilan.</p>
     <div class="cards">
       <div class="card" style="--p:25%"><h3><span class="s1">01 Test T0</span></h3><p>3 h maximum. Échauffement, 20 min à fond, pré-fatigue en endurance, 20 min à fond. Tu peux en faire ta sortie longue de la semaine.</p></div>
-      <div class="card" style="--p:50%"><h3><span class="s2">02 Six semaines de protocole</span></h3><p>Juste 1 séance par semaine, d’intensité proche du seuil, à faire pendant ta sortie longue. À côté, tu t'entraînes comme d'habitude.</p></div>
+      <div class="card" style="--p:50%"><h3><span class="s2">02 Six semaines de protocole*</span></h3><p>Ton groupe est tiré au sort. Juste 1 séance par semaine, d’intensité proche du seuil, à faire pendant ta sortie longue. À côté, tu t'entraînes comme d'habitude.</p></div>
       <div class="card" style="--p:75%"><h3><span class="s3">03 Test T1</span></h3><p>La même séance, sur le même appareil, pour mesurer ce qui a bougé.</p></div>
-      <div class="card" style="--p:100%"><h3><span class="s4">04 Ton bilan*</span></h3><p>Ton profil de durabilité avant et après, tes zones recalibrées, puis les résultats de l'étude présentés à tous les participants.</p></div>
-    <p class="note-b">* Délai de plusieurs mois, après soutenance et validation du jury pour le mémoire.</p>
+      <div class="card" style="--p:100%"><h3><span class="s4">04 Ton bilan**</span></h3><p>Ton profil de durabilité avant et après, tes zones recalibrées, puis les résultats de l'étude présentés à tous les participants.</p></div>
+    <p class="note-b">* C’est moi qui te donne le contenu de chaque séance à faire.<br>** Délai de plusieurs mois, après soutenance et validation du jury pour le mémoire.</p>
     </div>
     <div class="groups">
       <div>
         <h3>Deux groupes, les mêmes séances</h3>
-        <p>Un tirage au sort te place dans l'un des deux groupes. Les intervalles sont identiques. Ce qui change, c'est leur place dans la sortie longue : au début, ou à la fin quand tu es déjà fatigué.</p>
+        <p>Les groupes sont faits par tirage au sort : tu ne choisis pas le tien. Les intervalles sont identiques. Ce qui change, c'est leur place dans la sortie longue : au début, ou à la fin quand tu es déjà fatigué.</p>
       </div>
       <svg viewBox="0 0 640 330" role="img" aria-label="Deux sorties longues. Groupe début : échauffement puis quatre intervalles au seuil à frais, puis endurance. Groupe fin : endurance, puis les mêmes quatre intervalles à la fin, dans la fatigue.">
         <defs><pattern id="h2" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f3f5f4"/><line x1="0" y1="0" x2="0" y2="8" stroke="#2e8b57" stroke-opacity=".28" stroke-width="2"/></pattern></defs>
@@ -415,6 +417,60 @@ a:focus-visible{outline:3px solid var(--g2);outline-offset:3px}
 </style>
 <style>
 .band:not(.grey):not(.end){background:radial-gradient(circle at 78% 22%,rgba(46,139,87,.07),transparent 38%),radial-gradient(circle at 6% 92%,rgba(224,122,46,.05),transparent 32%),radial-gradient(circle at 30% 0%,rgba(28,36,32,.04),transparent 30%),linear-gradient(118deg,#ffffff 0 40%,#eef1ef 76%,#f6f7f6 100%)}
+</style>
+<style>
+html,body{background:#07090a}
+.hero{padding-top:max(28px,env(safe-area-inset-top))}
+.hero h1{font-size:clamp(40px,6.6vw,96px)}
+.hero .wrap{grid-template-areas:"h h" "b b" "t f" "c c"}
+.hero figure{padding:18px 20px 12px}
+@media(max-width:880px){.hero .wrap{grid-template-areas:"h" "b" "t" "f" "c"}}
+@media(max-width:600px){
+ .hero{padding-top:max(22px,env(safe-area-inset-top));padding-bottom:26px}
+ .hero h1{font-size:44px;margin-bottom:10px!important}
+ .hero .txt>p{font-size:16px}
+ .hero .ticks.hm{font-size:17px}
+ .hero figure{margin-top:34px!important;padding:12px 10px 8px}
+ .hero .cta{margin-top:34px}
+ .hero .cta .btn{min-height:56px;font-size:19px}
+}
+</style>
+<style>
+html,body{background:#07090a}
+.hero .wrap{grid-template-areas:"h h" "b b" "t f" "c c"}
+.hero .byline{grid-area:b;margin:0 0 40px;font-size:17px;color:#aeb5b1;letter-spacing:.02em}
+.hero h1{margin-bottom:10px!important;font-size:clamp(40px,6.4vw,104px)}
+.hero{min-height:100lvh}
+@media(max-width:880px){.hero .wrap{grid-template-areas:"h" "b" "t" "f" "c"}}
+@media(max-width:600px){
+ .hero{padding-inline:16px;padding-top:16px}
+ .hero h1{font-size:48px;margin-bottom:6px!important}
+ .hero .byline{font-size:14px;margin-bottom:18px}
+ .hero .txt>p{margin-bottom:8px}
+ .hero figure{margin-top:12px!important}
+ .hero .cta{margin-top:18px}
+}
+</style>
+<style>
+/* aération des sections (hors premier écran) */
+.band:not(.hero){padding-block:clamp(72px,9vw,128px)}
+.band:not(.hero) h2{margin-bottom:.6em}
+.band:not(.hero) p{line-height:1.7}
+.cards{gap:28px;margin-top:16px}
+.intro{margin-bottom:44px}
+.groups{margin-top:clamp(56px,7vw,88px)}
+.hy-in{margin-bottom:32px}.hy{gap:26px}
+.cal{margin-top:36px}
+.fit{gap:28px;margin-top:20px}
+.note-b{margin-top:20px;line-height:1.6}
+.end .btns{margin-top:30px}
+@media(max-width:600px){
+ .band:not(.hero){padding-block:60px}
+ #durab{padding-block:44px!important}
+ .cards{gap:20px}
+ .intro{margin-bottom:30px}
+ .hy{gap:20px}
+}
 </style>
 </body>
 </html>
