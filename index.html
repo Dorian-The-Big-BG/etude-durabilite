@@ -54,7 +54,7 @@ a:focus-visible{outline:3px solid var(--g2);outline-offset:3px}
     <div class="txt">
       <p>Dans le cadre d’un mémoire de recherche en sciences du sport, je recherche des cyclistes amateurs/compétiteurs.</p>
       <ul class="ticks hm">
-        <li>Mesure de puissance 20 min en condition fraîche, et 20 min en condition fatiguée.</li>
+        <li>Mesure de puissance 20 min en condition fraîche et 20 min en condition fatiguée, avant protocole (T0) et après protocole (T1).</li>
         <li>Mesure de l’évolution des puissances, en % de perte → durabilité.</li>
         <li>6 semaines de protocole, dont 1 séance d’intensité proche du seuil.</li>
       </ul>
@@ -78,7 +78,7 @@ a:focus-visible{outline:3px solid var(--g2);outline-offset:3px}
           
         </g>
       </svg>
-      <figcaption>Schéma d'une séance test.</figcaption>
+      <figcaption>* Test préconisé à T0 et à T1.</figcaption>
     </figure>
     <div class="cta">
       <a class="btn full" href="https://docs.google.com/forms/d/e/1FAIpQLScF6PT9M46rNiZx-fdrskPbDPeDI11NbzlI19bpFu0TzuHV1g/viewform" target="_blank" rel="noopener" data-go>Je me pré-inscris</a>
@@ -431,7 +431,7 @@ html,body{background:#07090a}
  .hero .txt>p{font-size:16px}
  .hero .ticks.hm{font-size:17px}
  .hero figure{margin-top:34px!important;padding:12px 10px 8px}
- .hero .cta{margin-top:34px}
+ .hero .cta{margin-top:28px}
  .hero .cta .btn{min-height:56px;font-size:19px}
 }
 </style>
@@ -526,17 +526,17 @@ h2,h3,.hy b{font-family:"Squada One","Arial Narrow",sans-serif;text-transform:up
 @media(max-width:600px){
  .hero{padding-top:24px}
  .hero h1{font-size:39px;margin-bottom:9px!important}
- .hero .byline{font-size:13.5px;margin-bottom:35px}
+ .hero .byline{font-size:13.5px;margin-bottom:30px}
  .hero .txt>p{font-size:14.5px;line-height:1.5;margin-bottom:22px}
  .hero .ticks.hm{font-size:15px;line-height:1.4;gap:7px!important}
- .hero figure{margin-top:36px!important;padding:7px 6px 3px}
+ .hero figure{margin-top:28px!important;padding:7px 6px 3px}
  .hero svg{max-height:136px}
- .hero .cta{margin-top:34px}
+ .hero .cta{margin-top:28px}
  .hero .cta .btn{min-height:45px;font-size:17px}
  .hero .cta .free{margin-top:11px;font-size:14px}
 }
 </style>
-<style>.hero .ticks.hm{gap:5px!important}.hero .ticks.hm li{padding-top:0;padding-bottom:0}@media(min-width:601px){.hero .ticks.hm{line-height:1.5}}</style>
+<style>.hero .ticks.hm{gap:7px!important}.hero .ticks.hm li{padding-top:0;padding-bottom:0}@media(min-width:601px){.hero .ticks.hm{line-height:1.5}}</style>
 <style>
 /* sections de texte plus espacées (hors premier écran) */
 .band:not(.hero) h2{margin-bottom:1em}
@@ -559,6 +559,24 @@ h2,h3,.hy b{font-family:"Squada One","Arial Narrow",sans-serif;text-transform:up
  #durab h2{margin-bottom:20px}
  #durab h3{margin-bottom:14px}
  .hy{gap:32px}
+}
+</style>
+<style>
+/* légende du graphique visible */
+.hero figcaption{display:block!important;font-size:13px;color:var(--mute);text-align:right;margin:6px 4px 2px;font-style:italic}
+@media(max-width:600px){.hero figcaption{font-size:12px;margin-top:2px}}
+/* ordi : plus large et plus aéré */
+@media(min-width:601px){
+ .wrap{max-width:1380px}
+ .band{padding-inline:max(6vw,32px)}
+ .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:clamp(56px,7vw,120px)!important}
+ .hero{padding-top:56px;padding-bottom:140px!important}
+ .hero h1{margin-bottom:14px!important;font-size:clamp(44px,7.4vw,124px)}
+ .hero .byline{margin-bottom:64px}
+ .hero .txt>p{font-size:17px;margin-bottom:30px}
+ .hero .ticks.hm{font-size:18px;line-height:1.55;gap:12px!important}
+ .hero .cta{margin-top:72px}
+ .hero figure{padding:26px 26px 14px}
 }
 </style>
 </body>
